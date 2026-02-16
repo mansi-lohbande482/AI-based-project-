@@ -1,19 +1,4 @@
-AI-Skin-Disease-Detection/
-│
-├── data/
-│   ├── raw/
-│   ├── processed/
-│
-├── notebooks/
-│   ├── data_visualization.ipynb
-│
-├── src/
-│   ├── data_collection.py
-│   ├── data_preprocessing.py
-│
-├── requirements.txt
-├── README.md
-└── main.py
+AI-Skin-Disease-Detection
 import os
 import requests
 from tqdm import tqdm
